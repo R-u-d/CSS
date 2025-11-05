@@ -1,0 +1,55 @@
+body{
+  background-color: rgb(255, 255, 255);
+}
+
+.window{
+  background-color: rgb(181, 181, 181);
+  border: 20px;
+  width: 450px;
+  height: 150px;
+  }
+
+.border{
+  color: black;
+  
+}
+
+.titlebar{
+  background: linear-gradient(to right, #09057d, #d5d8f2);
+  color: #ffffff;
+  padding: 5px;
+  padding-left: 15px;
+}
+
+.error-icon{
+  padding: 15px;
+  width: 10%;
+  height: auto;
+  margin-right: 8px;
+}
+
+.middle-content{
+  display: flex;
+  align-items: center;
+}
+
+
+.ok-btn{
+  float: right;
+  padding: 5px;
+  margin-right: 35px;
+  background-color: rgb(181, 181, 181);
+  
+}
+
+
+/*
+button {
+  padding: 5px;
+  border: 2px solid #fdfcfc;
+  background: linear-gradient(to bottom, #ffffff, #888888);
+  font-size: 16px;
+  float: right;
+  margin-right: 35px;
+}
+*/
